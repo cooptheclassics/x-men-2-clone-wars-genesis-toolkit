@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "x-men-2-clone-wars-genesis-toolkit",
+  "name": "X-Men 2: Clone Wars Co-op Kit",
+  "system": "Genesis / Mega Drive",
+  "edition": "USA v1.0",
+  "mode": "2-4 players control X-Men together",
+  "requirements": "X-Men 2: Clone Wars USA v1.0 ROM, Genesis / Mega Drive emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/x-men-2-clone-wars-genesis-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
